@@ -1,0 +1,29 @@
+.main-title {
+  font-family: "Whisper", serif;
+  font-weight: bold;
+  font-style: normal;
+}
+
+.shopping_list.hidden {
+  display: none; /* Gizle */
+}
+
+.shopping_list.show {
+  display: block;
+}
+/* .badge_container {
+  position: relative; 
+  display: inline-block;
+} */
+
+.badge {
+  position: absolute;
+  top: 3px;
+  right: 20px;
+
+  background-color: red; /* İstediğiniz arka plan rengini kullanabilirsiniz */
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 0.75rem;
+}
